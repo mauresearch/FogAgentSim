@@ -1,0 +1,4 @@
+# Core simulator: Python standard library only.
+matplotlib>=3.5      # figures (plot.py, make_paper_tables.py)
+numpy>=1.21          # only for trace-driven mobility (SUMO traces, fogsim/tracemob.py)
+pytest>=7            # only for the test suite
