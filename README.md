@@ -307,7 +307,3 @@ of runs; and that the Clairvoyant reference is not worse than TWM.
 - `Clairvoyant` is a heuristic reference with full information, not an offline optimum.
 - The theory in the paper (bounds on the gap to the oracle and robustness) is not implemented as code; the code implements the algorithm.
 - The SUMO traces are from one road network, and tool-call durations come from published statistics, not from a measured agent trace.
-
-## License
-
-To be decided by the authors. Until a license file is added, all rights are reserved by the authors.
