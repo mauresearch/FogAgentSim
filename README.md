@@ -295,15 +295,3 @@ random numbers across policies; exact stall formulas for single-user Recompute a
 deadlock and zero memory at the end of runs (including memory shortage and detour); the trace-workload
 statistics; the decomposition of SIT into state and memory waits; the bandwidth estimate; determinism
 of runs; and that the Clairvoyant reference is not worse than TWM.
-
-## Limitations
-
-- Prefill cost is linear in the number of tokens by default; the quadratic attention term is available
-  (`prefill_quad_s`) and is used in the paper's sensitivity runs. Decode speed does not depend on context length.
-- GPU-to-CPU eviction is treated as overlapped and takes no time; CPU-to-GPU restore takes time.
-- Cells are geometric; radio hysteresis and wireless link errors are not modelled.
-- Background backhaul traffic is zero. Policies estimate the fair share of the bottleneck link.
-- Baselines are re-implementations of the core mechanisms in this simulator, not the authors' code.
-- `Clairvoyant` is a heuristic reference with full information, not an offline optimum.
-- The theory in the paper (bounds on the gap to the oracle and robustness) is not implemented as code; the code implements the algorithm.
-- The SUMO traces are from one road network, and tool-call durations come from published statistics, not from a measured agent trace.
